@@ -8,4 +8,4 @@ def hello_world():
 
 @app.route('/hello/')
 def hello():
-    return "Hello again!"
+    return Hi my name is someone"
